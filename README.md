@@ -32,6 +32,25 @@ iii> *codes/PoseModule.py*  - Get pose estimated of each person
 
 iv> *codes/main.py*  - Main file to run
 
+Method
+----------
+We tried to count the number of people from the first few frames. 
+![Counting Musicians](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/Output/count.gif)
+
+Once we found out the number of musicians playing the performance, we use Pose Estimation to store their movements. Using Optic Flow, we convert the individual musician's motion to one independent Oscillator. 
+![Pose Estimation](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/Output/pose%20estimation.gif)
+
+We use the four coupling Oscillator concept to mutually synchronize them to understand the tempo of the music. 
+![Oscillatory Interpretation](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/Output/Phase%20Oscillator.gif)
+
+
 
 Results
 ----------
+We compare the performance of the output of these different algorithms.
+![Output](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/Output/Output.png)
+
+Conclusion
+-----------------
+
+Swarm and kuramoto have good result, followed by Janus. 
