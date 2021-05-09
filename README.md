@@ -4,10 +4,10 @@ We evaluated four different algorithms  for understanding which algorithm can be
 
 We evaluated on URMP dataset. It contains 
 
-11 DUETS
+a) 11 DUETS
 
-12 TRIOS
+b) 12 TRIOS
 
-14 QUARTETS
+c) 14 QUARTETS
 
-7 QUINTETS
+d) 7 QUINTETS
