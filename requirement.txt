@@ -1,0 +1,8 @@
+numpy
+librosa
+matplotlib
+imutils
+opencv-python
+pandas
+scipy
+mediapipe
