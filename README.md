@@ -40,7 +40,7 @@ We tried to count the number of people from the first few frames.
 Once we found out the number of musicians playing the performance, we use Pose Estimation to store their movements. Using Optic Flow, we convert the individual musician's motion to one independent Oscillator. 
 ![Pose Estimation](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/Output/pose%20estimation.gif)
 
-We use the four coupling Oscillator concept to mutually synchronize them to understand the tempo of the music. 
+We use the four coupling Oscillator concept to mutually synchronize them to understand the tempo of the music.  ('Musician 4' is our robot)
 ![Oscillatory Interpretation](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/Output/Phase%20Oscillator.gif)
 
 
