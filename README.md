@@ -44,11 +44,27 @@ We use the four coupling Oscillator concept to mutually synchronize them to unde
 ![Oscillatory Interpretation](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/Output/Phase%20Oscillator.gif)
 
 
+Algorithms used to study
+----------------------
+Flock Equation
+![Flock Equation](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/equation/Flock.PNG)
+
+Janus Equation
+![Janus Equation](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/equation/Janus.PNG)
+
+Kuramoto's Oscillator
+![Kuramoto Equation](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/equation/KuramotoEqtn.PNG)
+
+Swarm Oscillator
+![Swarm Algo](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/equation/swarm.PNG)
+
+
+
 
 Results
 ----------
 We compare the performance of the output of these different algorithms.
-![Output](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/Output/Output.png)
+![Output](https://github.com/SutirthaChakraborty/Evaluation-of-Coupling-Algorithms-for-Musical-Ensemble/blob/main/Output/output.jpg)
 
 Conclusion
 -----------------
