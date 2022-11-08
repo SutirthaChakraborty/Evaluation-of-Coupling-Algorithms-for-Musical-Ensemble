@@ -92,7 +92,7 @@ def main():
     init_1 = np.array([[0.57, 3.36, 7.23, 3.28, 10.54],
                        [-2.25, -0.49, 2.61, 1.84, 2.89]])
     for attempt in [
-        # SongAttempt(init_1),
+        SongAttempt(init_1),
         # FirstAttempt(init_1),
         # SecondAttempt(init),
         # ThirdAttempt(init),
@@ -100,7 +100,7 @@ def main():
         # FifthAttempt(init),
         # SixthAttempt(init),
         # SwarmAttempt(init_1),
-        JanusAttempt(init_1),
+        # JanusAttempt(init_1),
     ]:
         # f = open('janus', 'w+')
         attempt.set_beat_track(beat_track)
@@ -109,8 +109,8 @@ def main():
         np.save('janus.npy', attempt.history)
         tt = np.load('janus.npy')
         print(tt)
-        # f.write(attempt.history)
-        # f.close()
+        f.write(attempt.history)
+        f.close()
         print("Complted=", attempt.history);
     pass
 

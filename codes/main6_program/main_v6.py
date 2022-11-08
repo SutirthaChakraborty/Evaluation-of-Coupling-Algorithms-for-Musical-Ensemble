@@ -39,9 +39,9 @@ if __name__ == "__main__":
     # Live Audio
     init = [[0.5, 0.5], [0, 0]]
     for attempt in [
-        # Swarmalator(init),
+        Swarmalator(init),
         # Kuramoto(init),
-        Janus(init),
+        # Janus(init),
     ]:
         attempt.set_in_mode(0)
         attempt.set_out_mode(0)
